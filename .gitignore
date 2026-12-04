@@ -1,0 +1,16 @@
+# Local customer data and generated deliverables
+/workspace/
+/output/
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# macOS archive metadata
+.DS_Store
+__MACOSX/
+._*
